@@ -1,0 +1,29 @@
+{
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "majd.demandingcrossbar128.workers.dev § 0",
+      "server": "104.16.71.13",
+      "server_port": 443,
+      "uuid": "5101072c-7196-4961-80a9-1218ae37025f",
+      "tls": {
+        "enabled": true,
+        "server_name": "majd.demandingcrossbar128.workers.dev",
+        "alpn": "http/1.1",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "majd.demandingcrossbar128.workers.dev"
+        },
+        "early_data_header_name": "Sec-WebSocket-Protocol"
+      },
+      "packet_encoding": "xudp"
+    }
+  ]
+}
